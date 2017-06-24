@@ -1,0 +1,11 @@
+http://www.ncdc.noaa.gov/data-access/model-data/model-datasets/global-forcast-system-gfs
+http://blog.forecast.io/how-quicksilver-images-are-generated/
+https://aws.amazon.com/noaa-big-data/nexrad/
+http://radar.weather.gov/Conus/full.php
+https://www.lightningmaps.org/?lang=en#m=sat;r=0;t=3;s=0;o=0;b=;n=0;
+http://en.blitzortung.org/live_lightning_maps.php
+http://thunder.msfc.nasa.gov/data/query/mission.png
+http://wwlln.net/WWLLN_movies/Movie_of_Lightning_in_Americas_BIG.gif
+http://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0193.jpg
+http://sdo.gsfc.nasa.gov/assets/img/latest/f_211_193_171_1024.jpg
+http://sdo.gsfc.nasa.gov/assets/img/latest/latest_1024_0304.jpg
